@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Frangipani Props — curated props for product shoots, campaigns, editorials and creative productions." />
+  <title>Frangipani Props — Studio Frangipani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Frangipani Props home">
+      <span class="brand-mark">*</span>
+      <span>
+        <strong>studio<br>frangipani</strong>
+        <small>PROPS</small>
+      </span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#collection">Collection</a>
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav-cta" data-open-quote>Request a quote <span>↗</span></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Props for things worth shooting</p>
+        <h1>Make the <em>frame</em><br>feel <strong>intentional.</strong></h1>
+        <p class="hero-text">
+          A curated prop library for product shoots, campaigns, editorials and creative productions.
+          Browse the collection, build your set and send us a rental request.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#collection">Explore collection <span>↓</span></a>
+          <button class="btn btn-ghost" data-open-quote>Start a rental <span>↗</span></button>
+        </div>
+        <div class="hero-meta">
+          <div><strong>11+</strong><span>prop families</span></div>
+          <div><strong>01</strong><span>curated studio</span></div>
+          <div><strong>∞</strong><span>ways to compose</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Decorative prop composition">
+        <div class="sun"></div>
+        <div class="arch arch-one"></div>
+        <div class="arch arch-two"></div>
+        <div class="prop-card card-a"><span>01</span><b>STONE<br>FORMS</b></div>
+        <div class="prop-card card-b"><span>02</span><b>GLASS<br>STORIES</b></div>
+        <div class="prop-card card-c"><span>03</span><b>OBJECTS<br>WITH CHARACTER</b></div>
+        <div class="hero-note">CURATED<br>FOR THE<br>CAMERA</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Collection highlights">
+      <div>TABLEWARE</div><i>✳</i><div>GLASSWARE</div><i>✳</i><div>DECOR</div><i>✳</i>
+      <div>METAL</div><i>✳</i><div>MARBLE</div><i>✳</i><div>WOOD</div><i>✳</i>
+      <div>LIGHTING</div><i>✳</i><div>SHOOT ESSENTIALS</div>
+    </section>
+
+    <section class="section collection" id="collection">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span></span> The library</p>
+          <h2>Build your <em>visual world.</em></h2>
+        </div>
+        <p class="section-intro">From everyday tableware to unusual display objects — choose a category, then open any piece for a closer look.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filters" id="filters"></div>
+        <label class="search">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search props..." />
+        </label>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No props found. Try another search or category.</div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-number">01</div>
+      <div>
+        <p class="eyebrow light"><span></span> More than a prop shop</p>
+        <h2>Objects that make<br><em>products feel alive.</em></h2>
+      </div>
+      <p>Use individual pieces or create a complete visual language around your shoot. We keep the collection flexible so your frame can stay focused.</p>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span></span> What we do</p>
+          <h2>From <em>idea</em> to frame.</h2>
+        </div>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card featured">
+          <div class="service-icon">◌</div>
+          <p>01 / PROP RENTAL</p>
+          <h3>Curated pieces,<br>ready for set.</h3>
+          <span>Browse, shortlist and request what you need for your rental dates.</span>
+          <button data-open-quote>Build a rental →</button>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">✦</div>
+          <p>02 / SHOOT SUPPORT</p>
+          <h3>Make the setup<br>feel considered.</h3>
+          <span>Use the library as a starting point for product and campaign styling.</span>
+          <a href="#contact">Talk to us →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">⌁</div>
+          <p>03 / SPECIAL REQUESTS</p>
+          <h3>Something specific<br>in your head?</h3>
+          <span>Customised and specially purchased props can be arranged with advance approval.</span>
+          <button data-open-special>Discuss a special prop →</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="process-left">
+        <p class="eyebrow"><span></span> Simple by design</p>
+        <h2>Four steps.<br><em>One better frame.</em></h2>
+      </div>
+      <div class="process-list">
+        <div><span>01</span><div><h3>Tell us what you're shooting</h3><p>Share your concept, dates and the kind of objects you're after.</p></div></div>
+        <div><span>02</span><div><h3>Shortlist your props</h3><p>Choose pieces from the collection and add them to your request.</p></div></div>
+        <div><span>03</span><div><h3>Confirm the booking</h3><p>Availability is confirmed before a rental is locked in.</p></div></div>
+        <div><span>04</span><div><h3>Collect, shoot, return</h3><p>Props leave with a booking reference and return by the agreed date/time.</p></div></div>
+      </div>
+    </section>
+
+    <section class="terms-preview">
+      <div>
+        <p class="eyebrow"><span></span> Rental essentials</p>
+        <h2>Clear terms.<br><em>No surprises.</em></h2>
+      </div>
+      <div class="term-points">
+        <p><b>Booking reference</b> — every rental gets a booking/reference number.</p>
+        <p><b>Care & condition</b> — props should return in the same condition, allowing documented existing wear.</p>
+        <p><b>Delivery</b> — delivery charges are borne by the client.</p>
+        <p><b>Custom props</b> — advance approval and payment may be required; changes can incur additional charges.</p>
+        <button class="text-btn" data-open-terms>Read rental terms →</button>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <div>
+          <p class="eyebrow light"><span></span> Let's connect</p>
+          <h2>Have a frame<br>in mind?</h2>
+          <p>Tell us what you're creating. We'll take it from there.</p>
+        </div>
+        <form id="contactForm">
+          <label>Name<input required name="name" placeholder="Your name" /></label>
+          <label>Email<input required type="email" name="email" placeholder="you@example.com" /></label>
+          <label>What are you shooting?<textarea required name="message" rows="3" placeholder="Campaign, product shoot, editorial..."></textarea></label>
+          <button class="btn btn-light" type="submit">Send enquiry <span>↗</span></button>
+          <div class="form-success" id="contactSuccess" hidden>Thanks — your enquiry has been captured in this prototype.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark">*</span><strong>studio frangipani</strong><small>PROPS</small></div>
+    <p>Registered name: Studio Frangipani · Pen name: Frangipani Props</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="quoteDrawer" aria-hidden="true">
+    <button class="close-btn" data-close>×</button>
+    <p class="eyebrow"><span></span> Rental request</p>
+    <h2>Build your<br><em>request.</em></h2>
+    <div class="request-items" id="requestItems"></div>
+    <div class="request-total"><span>Selected props</span><strong id="requestCount">0</strong></div>
+    <form id="quoteForm">
+      <label>Name<input required name="name" placeholder="Your name / studio" /></label>
+      <label>Rental dates<div class="date-row"><input required type="date" name="from" id="dateFrom"><input required type="date" name="to" id="dateTo"></div></label>
+      <label>Project type<select name="type"><option>Product shoot</option><option>Campaign</option><option>Editorial</option><option>Social content</option><option>Other</option></select></label>
+      <label>Notes<textarea name="notes" rows="3" placeholder="Anything we should know?"></textarea></label>
+      <button class="btn btn-dark full" type="submit">Send rental request <span>↗</span></button>
+      <div class="form-success" id="quoteSuccess" hidden>Request received — this prototype would now send the enquiry to the studio.</div>
+    </form>
+  </aside>
+
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <button class="close-btn" data-close>×</button>
+    <div id="detailContent"></div>
+  </div>
+
+  <div class="modal small-modal" id="termsModal" aria-hidden="true">
+    <button class="close-btn" data-close>×</button>
+    <p class="eyebrow"><span></span> Client rental terms</p>
+    <h2>Before the props<br><em>leave the studio.</em></h2>
+    <div class="terms-modal-content">
+      <p><b>Booking.</b> Every booking has a reference number. The rental period is agreed in advance, and availability is not guaranteed until the booking is confirmed.</p>
+      <p><b>Client responsibility.</b> Props are for the agreed period, should be handled with reasonable care, and may not be lent, sub-rented or modified without permission.</p>
+      <p><b>Collection & delivery.</b> Collection and return happen during agreed timings. Delivery charges are borne by the client.</p>
+      <p><b>Returns.</b> Props must return by the agreed date/time with all accessories. Late returns may incur additional rental charges.</p>
+      <p><b>Special props.</b> Customised props require advance approval and payment. Once approved or ordered, they may be non-cancellable and non-refundable.</p>
+      <p><b>Cancellation.</b> The supplied terms state that cancellation after confirmation is subject to 100% payment, while cancellation 24 hours before the booking date is fully refundable.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
